@@ -2,7 +2,7 @@
 A technical case study explaining how QR codes work, their structure, data encoding, scanning process, error correction, security, and real-world applications.
 ## Introduction
 
-          <img width="597" height="335" alt="images" src="https://github.com/user-attachments/assets/caaf681c-96fe-459d-a06c-1563e26893f5" />
+<img width="348" height="233" alt="images" src="https://github.com/user-attachments/assets/fe2f9452-22bb-42b0-bae7-05bf36387bde" />
 
 
 Quick Response(QR) is a 2-dimentional bar code, which stores information like text,urls,contact details,payment informations and wifi credentials.
@@ -68,19 +68,19 @@ uses:
 
 ## How Data is Stored
 
-    <img width="1280" height="720" alt="1720613549285" src="https://github.com/user-attachments/assets/2734ac55-8c54-4be4-8302-c187f16152d9" />
+<img width="472" height="649" alt="images" src="https://github.com/user-attachments/assets/f2f1bd25-e6e3-47ea-abf7-cb02063e3964" />
 
 
 QR codes store information as a pattern of black and white squares called **modules**. Before being stored, the data is converted into **binary (0s and 1s)** using an appropriate encoding mode.
 
-### Data Modes
+# Data Modes
 
 * *Numeric*: Stores numbers only (0–9).
 * *Alphanumeric*: Stores letters, numbers, and selected symbols.
 * *Byte*: Stores text, special characters, and UTF-8 data.
 * *Kanji*: Stores Japanese Kanji characters efficiently.
 
-### Data Encoding Process
+# Data Encoding Process
 
 1. The input data is converted into binary.
 2. Error correction data is added.
@@ -105,7 +105,8 @@ This process produces a QR code that can be scanned quickly and accurately by co
 
 ## How QR Codes are Scanned
 
-    <img width="612" height="408" alt="images" src="https://github.com/user-attachments/assets/a0379d45-121c-475d-bdc3-3f158a9f4a19" />
+<img width="711" height="431" alt="images" src="https://github.com/user-attachments/assets/75eafeee-3016-4c47-9bfc-a2f7fc688892" />
+
 
 
 When a QR code is scanned, the device follows these steps:
@@ -148,8 +149,6 @@ Thanks to error correction, QR codes can often still be scanned successfully eve
 * **Versatile:** Supports text, URLs, contact details, payment information, Wi-Fi credentials, and more.
 * **Wide Applications:** Used in digital payments, marketing, healthcare, education, transportation, and inventory management.
 
-## Limitations
-
 ## Limitations of QR Codes
 
 * **Requires a Scanner:** A smartphone or QR code scanner is needed to read the code.
@@ -186,6 +185,9 @@ QR codes are widely used across various industries because they provide a fast a
 *Inventory Management*: Tracks products and manages stock efficiently.
 
 ## Conclusion
+
+<img width="376" height="500" alt="images" src="https://github.com/user-attachments/assets/18cf3a7c-94c5-4cbd-bbef-db6655593f26" />
+
 
 QR codes have become an essential technology for sharing information quickly and efficiently. Their high data capacity, fast scanning, and built-in error correction make them more reliable than traditional barcodes. Today, QR codes are widely used in digital payments, healthcare, transportation, education, retail, and many other industries.
 
