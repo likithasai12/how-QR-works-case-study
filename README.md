@@ -18,17 +18,17 @@ These are introduced to provide greater storage capacity and faster scanner. Tod
  
 ## What is a QR Code?
 
-The information is stored in form of balck and white square modules arranged within a square grid.Unlike traditional one dimensional barcodes (stores data only horizontally),QR stores data horizontally and vertically . 
+The information is stored in form of balck and white square modules arranged within a square grid.Unlike traditional one dimensional barcodes (stores data only horizontally),QR stores data horizontally and vertically .  
 A QR code can store various types of data, including:
--> Website URLs
--> Plain text
--> Contact information (vCard)
--> Phone numbers
--> Email addresses
--> Wi-Fi login credentials
--> Payment information
--> Geographic locations
--> Event details
+-> Website URLs  
+-> Plain text  
+-> Contact information (vCard)  
+-> Phone numbers  
+-> Email addresses  
+-> Wi-Fi login credentials  
+-> Payment information  
+-> Geographic locations  
+-> Event details  
 It have the ability to be scanned and decoded rapidly,even when viewed frlm different angles or when the part of qr code is damaged!!
 
 ## Types of QR Codes
@@ -37,19 +37,19 @@ It have the ability to be scanned and decoded rapidly,even when viewed frlm diff
 
 
 There are 2 types of QR codes 
-**1.Static QR code 
-2.Dynamic QR code**
+**1.Static QR code   
+2.Dynamic QR code**  
 1.Static QR code: Permanently stores data within QR code.Information cannot be edited or updated.
-uses:
-           -> wifi credentials 
-           -> contact informmation
-           -> personal websites
-           -> educational material
-2.Dynamic QR code: Stores a short redirect link instead of actual information.Inforamtion can be updated.
-uses: 
-           -> Marketing campaigns 
-           -> Event registrations
-           -> Digital Payments
+uses:  
+           -> wifi credentials   
+           -> contact informmation  
+           -> personal websites  
+           -> educational material  
+2.Dynamic QR code: Stores a short redirect link instead of actual information.Inforamtion can be updated.  
+uses:  
+           -> Marketing campaigns   
+           -> Event registrations  
+           -> Digital Payments  
            
 ## Structure of a QR Code
 
@@ -58,13 +58,13 @@ uses:
 
  QR code is a clever grid of black-and-white squares that quickly shares links, menus, or text with your phone's camera. It relies on specific hidden markers—like corner squares for direction, a blank white border to isolate the code, and built-in error backup—to scan instantly and accurately every single time.
  Key Parts of a QR Code
- *Quiet Zone*: The empty white border around the edge. It tells your phone's camera where the code starts and stops so it doesn't get confused by the background.
- *Finder Patterns*: The three big squares in the corners. These tell your scanner right away which way is up, down, or sideways.
- *Alignment Pattern*: A smaller square tucked near the bottom right. It straightens things out if the code is bent, warped, or printed on a curved surface.
- *Timing Patterns*: Tiny rows of alternating black and white dots. They act like a ruler to map out the grid size for your scanner.
- *Format Information*: A small section that whispers the rules being used, like how strict the error correction is or how the pattern is scrambled.
- *Version Information*: A tag used on larger, complex codes (starting at Version 7) to tell the phone how much data is packed inside.
- *Data & Error Correction Area*: The main puzzle of dots carrying the actual message. It also includes backup data so the code still works even if it gets scratched or dirty.
+ -> *Quiet Zone*: The empty white border around the edge. It tells your phone's camera where the code starts and stops so it doesn't get confused by background.  
+ -> *Finder Patterns*: The three big squares in the corners. These tell your scanner right away which way is up, down, or sideways.  
+ -> *Alignment Pattern*: A smaller square tucked near the bottom right. It straightens things out if the code is bent, warped, or printed on a curved surface.  
+ -> *Timing Patterns*: Tiny rows of alternating black and white dots. They act like a ruler to map out the grid size for your scanner.  
+ -> *Format Information*: A small section that whispers the rules being used, like how strict the error correction is or how the pattern is scrambled.  
+ -> *Version Information*: A tag used on larger, complex codes (starting at Version 7) to tell the phone how much data is packed inside.  
+ -> *Data & Error Correction Area*: The main puzzle of dots carrying the actual message. It also includes backup data so the code still works even if it gets scratched or dirty.
 
 ## How Data is Stored
 
@@ -111,10 +111,10 @@ This process produces a QR code that can be scanned quickly and accurately by co
 
 When a QR code is scanned, the device follows these steps:
 
-*Capture the Image*: The camera captures the QR code.
-*Detect the QR Code*: The scanner identifies the finder patterns and determines the code's orientation.
-*Decode the Data*: The black and white modules are converted back into binary data, and error correction is applied if needed.
-*Display the Information*: The decoded information, such as a website link, contact details, or payment request, is displayed or opened on the device.
+-> *Capture the Image*: The camera captures the QR code.
+-> *Detect the QR Code*: The scanner identifies the finder patterns and determines the code's orientation.
+-> *Decode the Data*: The black and white modules are converted back into binary data, and error correction is applied if needed.
+-> *Display the Information*: The decoded information, such as a website link, contact details, or payment request, is displayed or opened on the device.
 
 This entire process usually takes only a fraction of a second, making QR codes fast and convenient to use.
 
@@ -162,10 +162,10 @@ Thanks to error correction, QR codes can often still be scanned successfully eve
 
 Although QR codes are convenient, they can also be misused by attackers.
 
-*Phishing Attacks*: Fake QR codes may direct users to fraudulent websites that steal personal or financial information.
-*Malicious Downloads*: Some QR codes can lead to harmful files or applications.
-*Fake Payment QR Codes*: Attackers may replace genuine payment QR codes with their own to divert money.
-*Privacy Concerns*: Scanning unknown QR codes may expose users to unwanted tracking or data collection.
+-> *Phishing Attacks*: Fake QR codes may direct users to fraudulent websites that steal personal or financial information.
+-> *Malicious Downloads*: Some QR codes can lead to harmful files or applications.
+-> *Fake Payment QR Codes*: Attackers may replace genuine payment QR codes with their own to divert money.
+-> *Privacy Concerns*: Scanning unknown QR codes may expose users to unwanted tracking or data collection.
 Safety Tips:
            -> Scan QR codes only from trusted sources.
            -> Verify the website URL before opening it.
